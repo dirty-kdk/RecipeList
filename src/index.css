@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@400;700&display=swap');
+
+:root {
+  --primary-color: #e67e22;  /* Насыщенный оранжевый (морковный) */
+  --primary-color-dark: #d35400; /* Более темный оранжевый для :hover */
+  --dark-color: #333;
+  --text-color: #2c3e50; /* Чуть менее резкий черный для текста */
+
+  /* Твои цвета */
+  --background-color: #f5f0e1; /* Примерный бежевый с твоего скриншота */
+  --card-background-color: #fff; /* Белый или очень светлый для карточек */
+  
+  --border-radius: 8px;
+  --shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.6;
+  background-color: var(--background-color); /* Применяем твой фон */
+  color: var(--text-color);
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif; 
+  font-weight: 700;
+  line-height: 1.2;
+}

@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(229,222,202);
+}
+
+h1 {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.recipeList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.recipeCard {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.recipeCard img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.searchBar {
+  padding: 20px;
+  text-align: center;
+}
+
+.searchInput {
+  width: 60%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: var(--border-radius);
+  border: 2px solid #ddd;
+  transition: border-color 0.2s ease-in-out;
+  background-color: var(--card-background-color);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+.recipeLink {
+  text-decoration: none;
+  color: inherit;
+}
